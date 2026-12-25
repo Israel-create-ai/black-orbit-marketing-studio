@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "BLACK ØRBIT — Beyond the ordinary",
+      "hasCanvas": false,
+      "bodyTextLen": 3076,
+      "bodyTextHash": "d435fddde53eb7e48153c408c82ec017735273a5186b54896913d973a83a72de",
+      "bodyTextPrefix": "Skip to content BLACK ØRBIT SIGNAL UNIVERSE ORIGIN COMMAND ENTER",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "BLACK ØRBIT — Beyond the ordinary",
+      "hasCanvas": false,
+      "bodyTextLen": 3045,
+      "bodyTextHash": "ba8d52ce9edbe1c1bf49811f1fb388daac287e4ffb29c3ecd6ce3357b1648948",
+      "bodyTextPrefix": "Skip to content BLACK ØRBIT ENTER THE STUDIO CREATIVE INTELLIGEN",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: canvas disappeared"
+  ]
+}

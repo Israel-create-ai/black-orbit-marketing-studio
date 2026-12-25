@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "BLACK ØRBIT — Beyond the ordinary",
+      "hasCanvas": false,
+      "bodyTextLen": 3076,
+      "bodyTextHash": "e7f37dca2f8f945ef8d28da99fa6986262cde29912af6fc6e45afe7e0d8aebbc",
+      "bodyTextPrefix": "Skip to content BLACK ØRBIT SIGNAL UNIVERSE ORIGIN COMMAND ENTER",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "BLACK ØRBIT — Beyond the ordinary",
+      "hasCanvas": true,
+      "bodyTextLen": 3045,
+      "bodyTextHash": "857544eb1283821fbfd7117fb6472ae85f2af204955fe717984307b37f77717b",
+      "bodyTextPrefix": "Skip to content BLACK ØRBIT ENTER THE STUDIO CREATIVE INTELLIGEN",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
